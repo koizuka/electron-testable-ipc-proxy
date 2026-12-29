@@ -46,7 +46,7 @@
     "@rollup/plugin-terser": "^1.0.0",
     "@vitest/ui": "^5.0.1",
     "oxlint": "^1.94.0",
-    "rollup": "^4.52.0",
+    "rollup": "^5.2.0",
     "typescript": "^7.0.2",
     "vitest": "^5.0.1"
   },
